@@ -1,0 +1,76 @@
+# Python cache
+_pycache_/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+.build-env/
+
+# PyInstaller build files
+build/
+dist/
+*.spec
+*.exe
+*.dll
+*.manifest
+
+# Python packaging
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+
+# Logs and error reports
+*.log
+test-error.txt
+Failed files-*.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+~$*
+
+# Customer PDF files
+*.pdf
+
+# Keep sample PDF required for build self-test
+!mixed.pdf
+
+# Input and output directories
+input/
+output/
+Converted PDFs*/
+reports/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
